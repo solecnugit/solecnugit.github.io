@@ -1,9 +1,10 @@
 ---
 name: Kaiwen Yao
 image: images/members/Kaiwen-Yao.jpg
-role: undergraduatestu
+role: alumni
 grade: 2022
-description: 
+student_type: undergraduatestu
+description: Sun Yat-sen University
 links:
   email: 10224507041@stu.ecnu.edu.cn
 ---

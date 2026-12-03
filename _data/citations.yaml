@@ -1,5 +1,166 @@
 # DO NOT EDIT, GENERATED AUTOMATICALLY
 
+- title: 'AutoCO: An Online Continuous Optimization System for Phase-Changing Database
+    Workloads'
+  authors:
+  - Yufeng Li
+  - Yue Tang
+  - Yinqiu Chen
+  - Haoyu Liao
+  - Jianmei Guo
+  - Zhaohui Du
+  - Zhiwei Ying
+  - Bo Huang
+  type: paper
+  publisher: ACM Transactions on Architecture and Code Optimization
+  description: AutoCO is a cross-architecture continuous online binary optimization
+    system designed for long-running applications with phase-changing workloads. Unlike
+    existing online optimizers that perform only a single optimization round, AutoCO
+    establishes a closed feedback loop that monitors workload behavior, filters candidate
+    phase changes through a lifetime-aware trigger, maps runtime profiles back to
+    the original binary, generates phase-specific optimized code, and safely injects
+    it into the running process without requiring a restart. It supports both x86-64
+    and AArch64 and employs asynchronous resource reclamation to remove obsolete code
+    versions. By continually aligning binary code layout with evolving runtime behavior,
+    AutoCO mitigates optimization staleness while maintaining execution robustness
+    and sustainable memory usage.
+  date: '2026-07-30'
+  image: images/publications/AutoCO.png
+  buttons:
+  - type: website
+    link: https://dl.acm.org/doi/10.1145/3832323
+  - type: source
+    link: none
+  tags:
+  - continuous online optimization
+  - phase change
+  - cross-architecture
+  link: https://dl.acm.org/doi/10.1145/3832323
+  plugin: sources.py
+  file: sources.yaml
+- title: 'RVV-Morpher: A Semantic-Aware Static Binary Rewriter forCross-Version Portability
+    in RVV'
+  authors:
+  - Yuexi Zou
+  - Jianing Yang
+  - Jianmei Guo
+  - Bo Huang
+  type: paper
+  publisher: ACM Transactions on Embedded Computing Systems
+  description: RVV (RISC-V Vector Extension) provides a flexible and scalable vector
+    architecture that enables high performance across multiple domains. However, the
+    continuous evolution of the RVV specification, from early drafts to the ratified
+    v1.0, has led to notable ISA (Instruction Set Architecture) fragmentation, which
+    poses persistent challenges to the longevity and portability of compiled software.
+    In particular, binaries produced for one ISA version often fail to execute correctly
+    on hardware supporting another ISA version, thereby undermining both software
+    portability and hardware reuse. To bridge this gap and enrich the RISC-V software
+    ecosystem, this paper presents RVV-Morpher, a semantic-aware static binary rewriting
+    framework that enables portability across binaries targeting different RVV versions.
+    Operating directly at the binary level, RVV-Morpher preserves program correctness
+    and generates efficient code by decoding, analyzing, optimizing, and reconstructing
+    vector instructions to bridge differences in encoding and semantics.
+  date: '2026-06-08'
+  image: images/publications/RVV-Morpher.png
+  buttons:
+  - type: website
+    link: https://doi.org/10.1145/3820780
+  - type: source
+    link: none
+  tags:
+  - static analysis
+  - binary rewriting
+  - RVV
+  - vectorization
+  link: https://doi.org/10.1145/3820780
+  plugin: sources.py
+  file: sources.yaml
+- title: 'CDMF: A Cross-ISA Data Morphing Framework to Enhance Library ABI Compatibility
+    in Static Binary Translation'
+  authors:
+  - Yilei Zhang
+  - Yinqiu Chen
+  - Jinrui Shi
+  - Jianmei Guo
+  - Bo Huang
+  type: paper
+  publisher: ACM Transactions on Architecture and Code Optimization
+  description: "The use of standard libraries is a common practice in software development,\
+    \ highlighting the critical need to enhance library Application Binary Interface\
+    \ (ABI) compatibility across diverse Instruction Set Architectures (ISAs) in binary\
+    \ translation. While standard library functions\u2019 Application Programming\
+    \ Interface (API) remains consistent across ISAs, their detailed implementations,\
+    \ particularly those involving composite data types, exhibit certain variations.\
+    \ These discrepancies result in ABI inconsistencies for identical function APIs\
+    \ across ISAs. Failure to resolve such ABI mismatches during binary translation\
+    \ can lead to misinterpretation of data passed via the ABI on the target ISA,\
+    \ ultimately causing application crashes. This paper introduces CDMF, a Cross-ISA\
+    \ Data Morphing Framework to enhance library ABI compatibility in static binary\
+    \ translation (SBT). CDMF automates the detection of cross-ISA library ABI incompatibilities,\
+    \ addressing challenges that previously demanded manual intervention. Our evaluation\
+    \ shows that integrating CDMF with EFACT_MC improves the translation success rates\
+    \ by 33.3% on SPEC CPU\xAE 2006 C benchmarks. Furthermore, we present EC-SBT,\
+    \ a retargetable SBT enhanced by CDMF, which efficiently migrates x86_64 binaries\
+    \ to AArch64. Compared with Box64, EC-SBT is 1.74\xD7 faster on EEMBC and is 1.23\xD7\
+    \ faster on SPEC CPU\xAE 2006 C benchmarks, showcasing its efficiency."
+  date: '2026-05-08'
+  image: images/publications/CDMF.jpg
+  buttons:
+  - type: website
+    link: https://dl.acm.org/doi/10.1145/3795140
+  - type: source
+    link: none
+  tags:
+  - cross-ISA data morphing
+  - library ABI compatibility
+  - polymorphic composite detection
+  - static binary translation
+  - reverse engineering
+  link: https://dl.acm.org/doi/10.1145/3795140
+  plugin: sources.py
+  file: sources.yaml
+- title: 'Dr.avx: A Dynamic Compilation System for Seamlessly Executing Hardware-Unsupported
+    Vectorization Instructions'
+  authors:
+  - Tang Yue
+  - Wu Mianzhi
+  - Li Yufeng
+  - Liao Haoyu
+  - Guo Jianmei
+  - Huang Bo
+  type: paper
+  publisher: 2026 IEEE/ACM International Symposium on Code Generation and Optimization
+  description: "Modern processors are breaking a fundamental rule: backward compatibility\
+    \ within their own ISA families. We term this Generational ISA Fragmentation (GIF),\
+    \ where newer processors cannot execute instructions supported by prior generations\
+    \ within the same ISA family. This phenomenon is exemplified by Intel's removal\
+    \ of AVX-512 from Alder Lake processors after years of deployment, ARM's inconsistent\
+    \ support for SVE across cores, and RISC-V's incompatible vector specifications.\
+    \ GIF causes illegal instruction crashes when running applications optimized for\
+    \ earlier processors on newer hardware, threatening the foundation of software\
+    \ portability that has underpinned decades of computing evolution. To address\
+    \ this, we present Dr.avx, a dynamic compilation system that enables seamless\
+    \ AVX-512 execution on hardware without AVX-512 support through instruction mirroring,\
+    \ AVX lowering, and scalar fallback strategies. Evaluation results show that Dr.avx\
+    \ outperforms Intel\u2019s proprietary SDE across SPEC benchmarks, production\
+    \ databases, and LLM inference. By providing an open and extensible implementation,\
+    \ our work offers a practical remedy for AVX-512 fragmentation and a scalable\
+    \ blueprint for addressing GIF problems across all major ISAs."
+  date: '2026-03-01'
+  image: images/publications/Dravx.jpg
+  buttons:
+  - type: website
+    link: https://ieeexplore.ieee.org/abstract/document/11394840
+  - type: source
+    link: https://solelab.tech/dev/dravx
+  tags:
+  - ISA Compatibility
+  - Dynamic Binary translation
+  - AVX-512
+  - SIMD
+  link: https://ieeexplore.ieee.org/abstract/document/11394840
+  plugin: sources.py
+  file: sources.yaml
 - title: 'FlexInstru: A Flexible Instrumentation Framework for Tracing Long-Running
     Native Workloads'
   authors:

@@ -1,9 +1,10 @@
 ---
 name: Tong Yang
 image: images/members/Tong-Yang.jpg
-role: masterstu
+role: alumni
 grade: 2023
-description: 
+student_type: masterstu
+description: Zeron
 links:
   email: tyang2001@163.com
 ---

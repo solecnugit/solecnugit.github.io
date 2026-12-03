@@ -18,7 +18,11 @@ jobs:
     # skip first run because nothing enabled or setup yet
     if: github.run_number != 1
     uses: ./.github/workflows/update-citations.yaml
+    with:
+      write-back: true
 
   build-site:
     needs: update-citations
     uses: ./.github/workflows/build-site.yaml
+    with:
+      ref: main

@@ -1,11 +1,12 @@
 ---
 name: Jia-ning Yang
 image: images/members/jianing-yang.jpg
-role: masterstu
+role: alumni
 grade: 2023
-description: 
+student_type: masterstu
+description: Huawei
 links:
   email: 1076819326@qq.com
 ---
 
-Jia-ning Yang is pursuing a graduate degree from the School of Data Science and Engineering, East China Normal University, Shanghai, China. Her research mainly focuses on OpenCL optimization on RISC-V.
+Jia-ning Yang received a graduate degree from the School of Data Science and Engineering, East China Normal University. Her research direction is LLVM-BOLT for RISC-V.
