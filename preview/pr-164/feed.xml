@@ -1,0 +1,495 @@
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.2">Jekyll</generator><link href="/preview/pr-164/feed.xml" rel="self" type="application/atom+xml" /><link href="/preview/pr-164/" rel="alternate" type="text/html" /><updated>2026-12-04T09:21:43+00:00</updated><id>/preview/pr-164/feed.xml</id><title type="html">System Optimization Lab</title><subtitle>SOLE (System Optimization Lab @ East China Normal University) · 华东师范大学系统优化实验室</subtitle><entry><title type="html">SOLE and PPI Co-organized the Third Academic Exchange Forum</title><link href="/preview/pr-164/2026/10/31/3rdPPI&SOLE-forum.html" rel="alternate" type="text/html" title="SOLE and PPI Co-organized the Third Academic Exchange Forum" /><published>2026-10-31T00:00:00+00:00</published><updated>2026-12-03T05:02:34+00:00</updated><id>/preview/pr-164/2026/10/31/3rdPPI&amp;SOLE-forum</id><content type="html" xml:base="/preview/pr-164/2026/10/31/3rdPPI&amp;SOLE-forum.html"><![CDATA[<p>On October 31, 2026, the Third PPI&amp;SOLE Workshop on Compilation and System Optimization was successfully held at the Yuan Tianfan Huimin Campus of Fudan University. Jointly organized by the Parallel Processing Institute (PPI) of Fudan University and the System Optimization Laboratory (SOLE) of East China Normal University, the workshop showcased recent research in compilation technology and system optimization and fostered academic exchange and collaboration between the two universities.</p>
+
+<p>2026年10月31日，PPI&amp;SOLE第三届编译与系统优化研讨会在复旦大学袁天凡慧敏校园顺利举行。本次研讨会由复旦大学并行处理研究所（PPI）与华东师范大学系统优化实验室（SOLE）联合主办，旨在展示双方在编译技术与系统优化领域的最新研究成果，促进两校师生之间的学术交流与合作。</p>
+
+<figure class="figure">
+  <a class="figure-image" aria-label="研讨会现场">
+    <img src="/preview/pr-164/images/news/3rdPPI-SOLE/01.jpg" style="
+        width: 80%;
+        max-height: unset;
+      " alt="研讨会现场" loading="lazy" onerror="this.src = '/preview/pr-164/images/fallback.svg'; this.onerror = null;" />
+  </a>
+  
+    <figcaption class="figure-caption">
+      研讨会现场
+
+    </figcaption>
+  
+</figure>
+
+<p>本次会议围绕编译技术、系统软件与性能优化等主题，设置了一个主题报告环节和两个科研分享环节，共邀请到1位老师和6位同学进行了精彩的学术报告。与会师生围绕报告中分享的研究成果进行了充分交流讨论，并进一步探讨了相关领域的技术进展与未来研究方向。</p>
+
+<figure class="figure">
+  <a class="figure-image" aria-label="研讨会会场及活动展示">
+    <img src="/preview/pr-164/images/news/3rdPPI-SOLE/02.jpg" style="
+        width: 80%;
+        max-height: unset;
+      " alt="研讨会会场及活动展示" loading="lazy" onerror="this.src = '/preview/pr-164/images/fallback.svg'; this.onerror = null;" />
+  </a>
+  
+    <figcaption class="figure-caption">
+      研讨会会场及活动展示
+
+    </figcaption>
+  
+</figure>
+
+<figure class="figure">
+  <a class="figure-image" aria-label="复旦大学大数据研究院">
+    <img src="/preview/pr-164/images/news/3rdPPI-SOLE/03.jpg" style="
+        width: 80%;
+        max-height: unset;
+      " alt="复旦大学大数据研究院" loading="lazy" onerror="this.src = '/preview/pr-164/images/fallback.svg'; this.onerror = null;" />
+  </a>
+  
+    <figcaption class="figure-caption">
+      复旦大学大数据研究院
+
+    </figcaption>
+  
+</figure>
+
+<p>在主题报告环节，吴明瑜老师以《面向超节点架构的语言虚拟机研究》为题，分享了面向新型计算架构的语言虚拟机优化研究。报告围绕超节点架构下的资源利用与数据共享问题，重点介绍了分离式垃圾回收和无序列化数据共享两项研究工作，展示了如何通过跨节点协同优化垃圾回收过程、减少数据传输开销，从而提升语言虚拟机的运行效率。</p>
+
+<figure class="figure">
+  <a class="figure-image" aria-label="主题报告：面向超节点架构的语言虚拟机研究">
+    <img src="/preview/pr-164/images/news/3rdPPI-SOLE/04.jpg" style="
+        width: 80%;
+        max-height: unset;
+      " alt="主题报告：面向超节点架构的语言虚拟机研究" loading="lazy" onerror="this.src = '/preview/pr-164/images/fallback.svg'; this.onerror = null;" />
+  </a>
+  
+    <figcaption class="figure-caption">
+      主题报告：面向超节点架构的语言虚拟机研究
+
+    </figcaption>
+  
+</figure>
+
+<p>Session 1科研分享环节围绕二进制翻译与优化、GPU数据结构等研究方向展开。汤越同学首先介绍了动态二进制翻译系统Dr.avx。该系统通过动态指令转换，使不支持AVX-512指令集的处理器也能够执行相关程序，并有效降低动态翻译带来的性能开销；赵传磊同学介绍了面向请求的并发GPU B+树Eirene，通过优化并发请求处理与数据访问方式，提升GPU B+树的执行效率和可扩展性；邹越溪同学分享了面向RISC-V向量扩展版本兼容的二进制重写工具RVV-Morpher。该工具通过对不同版本向量指令进行语义分析与转换，使面向新版本向量扩展编译的程序能够在旧版本硬件上运行，并尽可能保留向量化带来的性能收益。</p>
+
+<div class="cols" style="--cols: 2">
+  
+    
+    <div><figure class="figure">
+  <a class="figure-image" aria-label="报告：动态二进制翻译系统Dr.avx">
+    <img src="/preview/pr-164/images/news/3rdPPI-SOLE/05.jpg" style="
+        width: 100%;
+        max-height: unset;
+      " alt="报告：动态二进制翻译系统Dr.avx" loading="lazy" onerror="this.src = '/preview/pr-164/images/fallback.svg'; this.onerror = null;" />
+  </a>
+  
+    <figcaption class="figure-caption">
+      报告：动态二进制翻译系统Dr.avx
+
+    </figcaption>
+  
+</figure>
+
+</div>
+  
+    
+    <div><figure class="figure">
+  <a class="figure-image" aria-label="报告：面向请求的并发GPU B+树Eirene">
+    <img src="/preview/pr-164/images/news/3rdPPI-SOLE/06.jpg" style="
+        width: 100%;
+        max-height: unset;
+      " alt="报告：面向请求的并发GPU B+树Eirene" loading="lazy" onerror="this.src = '/preview/pr-164/images/fallback.svg'; this.onerror = null;" />
+  </a>
+  
+    <figcaption class="figure-caption">
+      报告：面向请求的并发GPU B+树Eirene
+
+    </figcaption>
+  
+</figure>
+
+</div>
+  
+</div>
+
+<figure class="figure">
+  <a class="figure-image" aria-label="报告：面向RISC-V向量扩展版本兼容的二进制重写工具RVV-Morpher">
+    <img src="/preview/pr-164/images/news/3rdPPI-SOLE/07.jpg" style="
+        width: 80%;
+        max-height: unset;
+      " alt="报告：面向RISC-V向量扩展版本兼容的二进制重写工具RVV-Morpher" loading="lazy" onerror="this.src = '/preview/pr-164/images/fallback.svg'; this.onerror = null;" />
+  </a>
+  
+    <figcaption class="figure-caption">
+      报告：面向RISC-V向量扩展版本兼容的二进制重写工具RVV-Morpher
+
+    </figcaption>
+  
+</figure>
+
+<p>Session 2科研分享环节围绕操作系统安全、运行时优化与异构计算等研究方向展开。戴华昇同学首先介绍了面向高安全的多内核操作系统的设计与实现。该系统通过构建动态异构冗余架构，结合多内核协同运行与共识裁决机制，提升操作系统的安全性与主动防御能力；李雨峰同学介绍了面向动态变化工作负载的在线持续优化系统AutoCO。该系统通过感知数据库运行过程中的负载变化，持续调整和优化程序代码，使系统能够适应不同运行阶段的性能需求；刘博同学分享了多级压缩存储的异构加速量子动力学模拟框架，通过结合多级数据压缩与CPU-GPU异构计算技术，有效降低大规模量子动力学模拟的内存开销，并显著提升模拟效率。</p>
+
+<div class="cols" style="--cols: 2">
+  
+    
+    <div><figure class="figure">
+  <a class="figure-image" aria-label="报告：面向高安全的多内核操作系统的设计与实现">
+    <img src="/preview/pr-164/images/news/3rdPPI-SOLE/08.jpg" style="
+        width: 100%;
+        max-height: unset;
+      " alt="报告：面向高安全的多内核操作系统的设计与实现" loading="lazy" onerror="this.src = '/preview/pr-164/images/fallback.svg'; this.onerror = null;" />
+  </a>
+  
+    <figcaption class="figure-caption">
+      报告：面向高安全的多内核操作系统的设计与实现
+
+    </figcaption>
+  
+</figure>
+
+</div>
+  
+    
+    <div><figure class="figure">
+  <a class="figure-image" aria-label="报告：面向动态变化工作负载的在线持续优化系统AutoCO">
+    <img src="/preview/pr-164/images/news/3rdPPI-SOLE/09.jpg" style="
+        width: 100%;
+        max-height: unset;
+      " alt="报告：面向动态变化工作负载的在线持续优化系统AutoCO" loading="lazy" onerror="this.src = '/preview/pr-164/images/fallback.svg'; this.onerror = null;" />
+  </a>
+  
+    <figcaption class="figure-caption">
+      报告：面向动态变化工作负载的在线持续优化系统AutoCO
+
+    </figcaption>
+  
+</figure>
+
+</div>
+  
+</div>
+
+<figure class="figure">
+  <a class="figure-image" aria-label="报告：多级压缩存储的异构加速量子动力学模拟框架">
+    <img src="/preview/pr-164/images/news/3rdPPI-SOLE/10.jpg" style="
+        width: 80%;
+        max-height: unset;
+      " alt="报告：多级压缩存储的异构加速量子动力学模拟框架" loading="lazy" onerror="this.src = '/preview/pr-164/images/fallback.svg'; this.onerror = null;" />
+  </a>
+  
+    <figcaption class="figure-caption">
+      报告：多级压缩存储的异构加速量子动力学模拟框架
+
+    </figcaption>
+  
+</figure>
+
+<p>本次研讨会展示了复旦大学与华东师范大学在编译与系统优化领域的前沿研究成果，也为与会师生提供了交流学术思想、分享研究经验的平台，促进了双方的学术交流与合作。期待未来双方继续加强交流，共同探索编译与系统优化领域的新技术与新方向。</p>
+
+<div class="cols" style="--cols: 2">
+  
+    
+    <div><figure class="figure">
+  <a class="figure-image" aria-label="与会师生交流合影">
+    <img src="/preview/pr-164/images/news/3rdPPI-SOLE/11.jpg" style="
+        width: 100%;
+        max-height: unset;
+      " alt="与会师生交流合影" loading="lazy" onerror="this.src = '/preview/pr-164/images/fallback.svg'; this.onerror = null;" />
+  </a>
+  
+    <figcaption class="figure-caption">
+      与会师生交流合影
+
+    </figcaption>
+  
+</figure>
+
+</div>
+  
+    
+    <div><figure class="figure">
+  <a class="figure-image" aria-label="与会师生交流参观">
+    <img src="/preview/pr-164/images/news/3rdPPI-SOLE/12.jpg" style="
+        width: 100%;
+        max-height: unset;
+      " alt="与会师生交流参观" loading="lazy" onerror="this.src = '/preview/pr-164/images/fallback.svg'; this.onerror = null;" />
+  </a>
+  
+    <figcaption class="figure-caption">
+      与会师生交流参观
+
+    </figcaption>
+  
+</figure>
+
+</div>
+  
+</div>]]></content><author><name>Jiaxuan Li</name></author><category term="event" /><summary type="html"><![CDATA[On October 31, 2026, the Third PPI&amp;SOLE Workshop on Compilation and System Optimization was successfully held at the Yuan Tianfan Huimin Campus of Fudan University. Jointly organized by the Parallel Processing Institute (PPI) of Fudan University and the System Optimization Laboratory (SOLE) of East China Normal University, the workshop showcased recent research in compilation technology and system optimization and fostered academic exchange and collaboration between the two universities.]]></summary></entry><entry><title type="html">Paper Accepted by ACM Transactions on Embedded Computing Systems - paper</title><link href="/preview/pr-164/2026/06/08/RVV-Morpher-accepted.html" rel="alternate" type="text/html" title="Paper Accepted by ACM Transactions on Embedded Computing Systems - paper" /><published>2026-06-08T00:00:00+00:00</published><updated>2026-12-03T05:02:34+00:00</updated><id>/preview/pr-164/2026/06/08/RVV-Morpher-accepted</id><content type="html" xml:base="/preview/pr-164/2026/06/08/RVV-Morpher-accepted.html"><![CDATA[<p>June, 2026. Paper RVV-Morpher: A Semantic-Aware Static Binary Rewriter for Cross-Version Portability in RVV was accepted by ACM Transactions on Embedded Computing Systems. 
+Congratulations to Yuexi Zou.</p>
+
+<blockquote>
+  <p><a href="https://dl.acm.org/doi/epdf/10.1145/3820780">PDF</a></p>
+</blockquote>]]></content><author><name></name></author><summary type="html"><![CDATA[June, 2026. Paper RVV-Morpher: A Semantic-Aware Static Binary Rewriter for Cross-Version Portability in RVV was accepted by ACM Transactions on Embedded Computing Systems. Congratulations to Yuexi Zou.]]></summary></entry><entry><title type="html">Paper Accepted by ACM Transactions on Architecture and Code Optimization - paper</title><link href="/preview/pr-164/2026/05/08/CDMF-accepted.html" rel="alternate" type="text/html" title="Paper Accepted by ACM Transactions on Architecture and Code Optimization - paper" /><published>2026-05-08T00:00:00+00:00</published><updated>2026-12-03T05:02:34+00:00</updated><id>/preview/pr-164/2026/05/08/CDMF-accepted</id><content type="html" xml:base="/preview/pr-164/2026/05/08/CDMF-accepted.html"><![CDATA[<p>May, 2026. Paper CDMF: A Cross-ISA Data Morphing Framework to Enhance Library ABI Compatibility in Static Binary Translation was accepted by ACM Transactions on Architecture and Code Optimization. 
+Congratulations to Yilei Zhang.</p>
+
+<blockquote>
+  <p><a href="https://dl.acm.org/doi/epdf/10.1145/3795140">PDF</a></p>
+</blockquote>]]></content><author><name></name></author><summary type="html"><![CDATA[May, 2026. Paper CDMF: A Cross-ISA Data Morphing Framework to Enhance Library ABI Compatibility in Static Binary Translation was accepted by ACM Transactions on Architecture and Code Optimization. Congratulations to Yilei Zhang.]]></summary></entry><entry><title type="html">SOLE and PPI Co-organized the Second Academic Exchange Forum</title><link href="/preview/pr-164/2025/08/25/2ndPPI&SOLE-forum.html" rel="alternate" type="text/html" title="SOLE and PPI Co-organized the Second Academic Exchange Forum" /><published>2025-08-25T00:00:00+00:00</published><updated>2026-12-03T05:02:34+00:00</updated><id>/preview/pr-164/2025/08/25/2ndPPI&amp;SOLE-forum</id><content type="html" xml:base="/preview/pr-164/2025/08/25/2ndPPI&amp;SOLE-forum.html"><![CDATA[<p>After a month of preparation and planning, on August 23, 2025, SOLE from East China Normal University and PPI (Parallel Processing Institution) from Fudan University jointly held the first academic exchange forum at the Mathematics Hall at East China Normal University.</p>
+
+<p>The forum aimed to provide a platform for students from both laboratories to engage in mutual learning and exchange, inspire innovative thinking, broaden academic horizons, and further promote collaboration between the two laboratories.</p>
+
+<p>SOLER Wenlong Mu, Jinrui Shi, Haoyu Liao and Jiaji Li presented their works at the forum.</p>
+
+<p>2025年8月23日下午，华东师范大学普陀校区数学馆成功举办了由复旦并行处理研究所与华东师范大学系统优化实验室联合组织的第二届学术交流论坛。
+本次论坛旨在为两实验室的学生提供一个相互学习与交流的平台，激发创新思维，拓展学术视野，进一步促进实验室间的共同发展。</p>
+
+<p>SOLE 实验室同学牟文龙、施瑾睿、廖浩宇和李佳骥四位同学依次做了报告。</p>
+
+<div class="cols" style="--cols: 2">
+  
+    
+    <div>
+<figure class="figure">
+  <a class="figure-image" aria-label="演讲者：牟文龙&lt;br&gt;主题：AOBO：针对AArch64应用程序的在线二进制优化器">
+    <img src="/preview/pr-164/images/news/2ndPPI-SOLE/mwl.jpg" style="
+        width: 80%;
+        max-height: unset;
+      " alt="演讲者：牟文龙&lt;br&gt;主题：AOBO：针对AArch64应用程序的在线二进制优化器" loading="lazy" onerror="this.src = '/preview/pr-164/images/fallback.svg'; this.onerror = null;" />
+  </a>
+  
+    <figcaption class="figure-caption">
+      演讲者：牟文龙<br />主题：AOBO：针对AArch64应用程序的在线二进制优化器
+
+    </figcaption>
+  
+</figure>
+
+</div>
+  
+    
+    <div>
+<figure class="figure">
+  <a class="figure-image" aria-label="演讲者：施瑾睿&lt;br&gt;主题：面向二进制优化场景的调试信息质量检测与修复">
+    <img src="/preview/pr-164/images/news/2ndPPI-SOLE/sjr.jpg" style="
+        width: 80%;
+        max-height: unset;
+      " alt="演讲者：施瑾睿&lt;br&gt;主题：面向二进制优化场景的调试信息质量检测与修复" loading="lazy" onerror="this.src = '/preview/pr-164/images/fallback.svg'; this.onerror = null;" />
+  </a>
+  
+    <figcaption class="figure-caption">
+      演讲者：施瑾睿<br />主题：面向二进制优化场景的调试信息质量检测与修复
+
+    </figcaption>
+  
+</figure>
+
+</div>
+  
+</div>
+
+<div class="cols" style="--cols: 2">
+  
+    
+    <div>
+<figure class="figure">
+  <a class="figure-image" aria-label="演讲者：廖浩宇&lt;br&gt;主题：反思评估可用CPU资源的方法：一种SMT感知的调度策略">
+    <img src="/preview/pr-164/images/news/2ndPPI-SOLE/lhy.jpg" style="
+        width: 80%;
+        max-height: unset;
+      " alt="演讲者：廖浩宇&lt;br&gt;主题：反思评估可用CPU资源的方法：一种SMT感知的调度策略" loading="lazy" onerror="this.src = '/preview/pr-164/images/fallback.svg'; this.onerror = null;" />
+  </a>
+  
+    <figcaption class="figure-caption">
+      演讲者：廖浩宇<br />主题：反思评估可用CPU资源的方法：一种SMT感知的调度策略
+
+    </figcaption>
+  
+</figure>
+
+</div>
+  
+    
+    <div>
+<figure class="figure">
+  <a class="figure-image" aria-label="演讲者：李佳骥&lt;br&gt;主题：基于可编程调度的 ARM NUMA 亲和性优化框架的设计与实现">
+    <img src="/preview/pr-164/images/news/2ndPPI-SOLE/ljj.jpg" style="
+        width: 80%;
+        max-height: unset;
+      " alt="演讲者：李佳骥&lt;br&gt;主题：基于可编程调度的 ARM NUMA 亲和性优化框架的设计与实现" loading="lazy" onerror="this.src = '/preview/pr-164/images/fallback.svg'; this.onerror = null;" />
+  </a>
+  
+    <figcaption class="figure-caption">
+      演讲者：李佳骥<br />主题：基于可编程调度的 ARM NUMA 亲和性优化框架的设计与实现
+
+    </figcaption>
+  
+</figure>
+
+</div>
+  
+</div>]]></content><author><name>Mianzhi Wu</name></author><category term="event" /><summary type="html"><![CDATA[After a month of preparation and planning, on August 23, 2025, SOLE from East China Normal University and PPI (Parallel Processing Institution) from Fudan University jointly held the first academic exchange forum at the Mathematics Hall at East China Normal University.]]></summary></entry><entry><title type="html">SOLERs Graduated!</title><link href="/preview/pr-164/2025/05/25/Graduation2025.html" rel="alternate" type="text/html" title="SOLERs Graduated!" /><published>2025-05-25T00:00:00+00:00</published><updated>2026-12-03T05:02:34+00:00</updated><id>/preview/pr-164/2025/05/25/Graduation2025</id><content type="html" xml:base="/preview/pr-164/2025/05/25/Graduation2025.html"><![CDATA[<p>The first PhD student and the second batch of master students in SOLE have successfully graduated.
+Congratulations to them, and we wish them a bright future ahead!</p>
+
+<p>实验室首位博士研究生和第二届硕士研究生顺利毕业。
+祝贺他们,祝他们工作顺利，前程似锦！</p>
+
+<figure class="figure">
+  <a class="figure-image" aria-label="The 2025 graduates and the advisor (from left to right, top to bottom, Prof. Bo Huang, Heyuan Hu, Di Wu, Yilei Zhang, Zekun Wang, Huanlun Cheng, Zhijie Xu, Prof. Jianmei Guo, Haoyu Liao, Keer Zhang and Yujie Han, respectively)">
+    <img src="/preview/pr-164/images/news/Graduates2025-1.jpg" style="
+        width: 80%;
+        max-height: unset;
+      " alt="The 2025 graduates and the advisor (from left to right, top to bottom, Prof. Bo Huang, Heyuan Hu, Di Wu, Yilei Zhang, Zekun Wang, Huanlun Cheng, Zhijie Xu, Prof. Jianmei Guo, Haoyu Liao, Keer Zhang and Yujie Han, respectively)" loading="lazy" onerror="this.src = '/preview/pr-164/images/fallback.svg'; this.onerror = null;" />
+  </a>
+  
+    <figcaption class="figure-caption">
+      The 2025 graduates and the advisor (from left to right, top to bottom, Prof. Bo Huang, Heyuan Hu, Di Wu, Yilei Zhang, Zekun Wang, Huanlun Cheng, Zhijie Xu, Prof. Jianmei Guo, Haoyu Liao, Keer Zhang and Yujie Han, respectively)
+
+    </figcaption>
+  
+</figure>
+
+<figure class="figure">
+  <a class="figure-image" aria-label="The first PhD student of SOLE, Yilei Zhang, and the advisor (from left to right, Prof. Bo Huang, Yilei Zhang, Prof. Jianmei Guo)">
+    <img src="/preview/pr-164/images/news/Graduates2025-2.jpg" style="
+        width: 80%;
+        max-height: unset;
+      " alt="The first PhD student of SOLE, Yilei Zhang, and the advisor (from left to right, Prof. Bo Huang, Yilei Zhang, Prof. Jianmei Guo)" loading="lazy" onerror="this.src = '/preview/pr-164/images/fallback.svg'; this.onerror = null;" />
+  </a>
+  
+    <figcaption class="figure-caption">
+      The first PhD student of SOLE, Yilei Zhang, and the advisor (from left to right, Prof. Bo Huang, Yilei Zhang, Prof. Jianmei Guo)
+
+    </figcaption>
+  
+</figure>
+
+<figure class="figure">
+  <a class="figure-image" aria-label="The SOLE family celebrating the graduation">
+    <img src="/preview/pr-164/images/news/Graduates2025-3.jpg" style="
+        width: 80%;
+        max-height: unset;
+      " alt="The SOLE family celebrating the graduation" loading="lazy" onerror="this.src = '/preview/pr-164/images/fallback.svg'; this.onerror = null;" />
+  </a>
+  
+    <figcaption class="figure-caption">
+      The SOLE family celebrating the graduation
+
+    </figcaption>
+  
+</figure>]]></content><author><name></name></author><category term="event" /><summary type="html"><![CDATA[The first PhD student and the second batch of master students in SOLE have successfully graduated. Congratulations to them, and we wish them a bright future ahead!]]></summary></entry><entry><title type="html">Paper Accepted by ACM TACO</title><link href="/preview/pr-164/2025/05/09/AOBO-accepted.html" rel="alternate" type="text/html" title="Paper Accepted by ACM TACO" /><published>2025-05-09T00:00:00+00:00</published><updated>2026-12-03T05:02:34+00:00</updated><id>/preview/pr-164/2025/05/09/AOBO-accepted</id><content type="html" xml:base="/preview/pr-164/2025/05/09/AOBO-accepted.html"><![CDATA[<p>May, 2025. Paper <em>AOBO: A Fast-Switching Online Binary Optimizer on AArch64</em> was accepted by ACM TACO. 
+Congratulations to Wenlong Mu and Yue Tang.</p>
+
+<blockquote>
+  <p><a href="https://dl.acm.org/doi/10.1145/3736170">PDF</a> (Open Access)</p>
+
+  <p><a href="https://github.com/solecnugit/AOBO">Source Code</a></p>
+</blockquote>]]></content><author><name></name></author><category term="paper" /><summary type="html"><![CDATA[May, 2025. Paper AOBO: A Fast-Switching Online Binary Optimizer on AArch64 was accepted by ACM TACO. Congratulations to Wenlong Mu and Yue Tang.]]></summary></entry><entry><title type="html">SOLE and PPI Co-organized the First Academic Exchange Forum</title><link href="/preview/pr-164/2024/11/25/1stPPI&SOLE-forum.html" rel="alternate" type="text/html" title="SOLE and PPI Co-organized the First Academic Exchange Forum" /><published>2024-11-25T00:00:00+00:00</published><updated>2026-12-03T05:02:34+00:00</updated><id>/preview/pr-164/2024/11/25/1stPPI&amp;SOLE-forum</id><content type="html" xml:base="/preview/pr-164/2024/11/25/1stPPI&amp;SOLE-forum.html"><![CDATA[<p>After a month of preparation and planning, on November 23, 2024, SOLE from East China Normal University and PPI (Parallel Processing Institution) from Fudan University jointly held the first academic exchange forum at the Computing Center at Fudan University, Handan Campus.</p>
+
+<p>The forum aimed to provide a platform for students from both laboratories to engage in mutual learning and exchange, inspire innovative thinking, broaden academic horizons, and further promote collaboration between the two laboratories.</p>
+
+<p>SOLER Yilei Zhang, Tong-yu Liu, Ning Li and Haoyu Liao presented their works at the forum.</p>
+
+<p>2024年11月23日下午，复旦大学邯郸校区计算中心成功举办了由复旦并行处理研究所与华东师范大学系统优化实验室联合组织的第一届学术交流论坛。
+本次论坛旨在为两实验室的学生提供一个相互学习与交流的平台，激发创新思维，拓展学术视野，进一步促进实验室间的共同发展。</p>
+
+<p>SOLE 实验室同学张义磊、刘通宇、李宁和廖浩宇四位同学依次做了报告。</p>
+
+<div class="cols" style="--cols: 2">
+  
+    
+    <div>
+<figure class="figure">
+  <a class="figure-image" aria-label="演讲者：张义磊&lt;br&gt;主题：静态二进制提升过程中的外部函数补全问题研究">
+    <img src="/preview/pr-164/images/news/1stPPI-SOLE/zyl.jpg" style="
+        width: 80%;
+        max-height: unset;
+      " alt="演讲者：张义磊&lt;br&gt;主题：静态二进制提升过程中的外部函数补全问题研究" loading="lazy" onerror="this.src = '/preview/pr-164/images/fallback.svg'; this.onerror = null;" />
+  </a>
+  
+    <figcaption class="figure-caption">
+      演讲者：张义磊<br />主题：静态二进制提升过程中的外部函数补全问题研究
+
+    </figcaption>
+  
+</figure>
+
+</div>
+  
+    
+    <div>
+<figure class="figure">
+  <a class="figure-image" aria-label="演讲者：刘通宇&lt;br&gt;主题：基于自适应分组的跨平台硬件性能计数器高效复用">
+    <img src="/preview/pr-164/images/news/1stPPI-SOLE/lty.jpg" style="
+        width: 80%;
+        max-height: unset;
+      " alt="演讲者：刘通宇&lt;br&gt;主题：基于自适应分组的跨平台硬件性能计数器高效复用" loading="lazy" onerror="this.src = '/preview/pr-164/images/fallback.svg'; this.onerror = null;" />
+  </a>
+  
+    <figcaption class="figure-caption">
+      演讲者：刘通宇<br />主题：基于自适应分组的跨平台硬件性能计数器高效复用
+
+    </figcaption>
+  
+</figure>
+
+</div>
+  
+</div>
+
+<div class="cols" style="--cols: 2">
+  
+    
+    <div>
+<figure class="figure">
+  <a class="figure-image" aria-label="演讲者：李宁&lt;br&gt;主题：针对延迟敏感型应用高效定位忙等待-同步性能缺陷">
+    <img src="/preview/pr-164/images/news/1stPPI-SOLE/ln.jpg" style="
+        width: 80%;
+        max-height: unset;
+      " alt="演讲者：李宁&lt;br&gt;主题：针对延迟敏感型应用高效定位忙等待-同步性能缺陷" loading="lazy" onerror="this.src = '/preview/pr-164/images/fallback.svg'; this.onerror = null;" />
+  </a>
+  
+    <figcaption class="figure-caption">
+      演讲者：李宁<br />主题：针对延迟敏感型应用高效定位忙等待-同步性能缺陷
+
+    </figcaption>
+  
+</figure>
+
+</div>
+  
+    
+    <div>
+<figure class="figure">
+  <a class="figure-image" aria-label="演讲者：廖浩宇&lt;br&gt;主题：DeployFix:基于约束求解的软件部署故障动态修复">
+    <img src="/preview/pr-164/images/news/1stPPI-SOLE/lhy.jpg" style="
+        width: 80%;
+        max-height: unset;
+      " alt="演讲者：廖浩宇&lt;br&gt;主题：DeployFix:基于约束求解的软件部署故障动态修复" loading="lazy" onerror="this.src = '/preview/pr-164/images/fallback.svg'; this.onerror = null;" />
+  </a>
+  
+    <figcaption class="figure-caption">
+      演讲者：廖浩宇<br />主题：DeployFix:基于约束求解的软件部署故障动态修复
+
+    </figcaption>
+  
+</figure>
+
+</div>
+  
+</div>]]></content><author><name>Yuexi Zou</name></author><category term="event" /><summary type="html"><![CDATA[After a month of preparation and planning, on November 23, 2024, SOLE from East China Normal University and PPI (Parallel Processing Institution) from Fudan University jointly held the first academic exchange forum at the Computing Center at Fudan University, Handan Campus.]]></summary></entry><entry><title type="html">Paper Accepted by IEEE TPDS</title><link href="/preview/pr-164/2024/11/06/RCPU-accepted.html" rel="alternate" type="text/html" title="Paper Accepted by IEEE TPDS" /><published>2024-11-06T00:00:00+00:00</published><updated>2026-12-03T05:02:34+00:00</updated><id>/preview/pr-164/2024/11/06/RCPU-accepted</id><content type="html" xml:base="/preview/pr-164/2024/11/06/RCPU-accepted.html"><![CDATA[<p>Nov., 2024. Paper <em>Retrospecting Available CPU Resources: SMT-Aware Scheduling to Prevent SLA Violations in Data Centers</em> was accepted by IEEE TPDS.
+Congratulations to Haoyu and Tong-yu.</p>
+
+<blockquote>
+  <p><a href="https://dl.acm.org/doi/10.1145/3691620.3695268">PDF</a></p>
+
+  <p><a href="https://github.com/solecnugit/deployfix">Source Code</a></p>
+</blockquote>]]></content><author><name></name></author><category term="paper" /><summary type="html"><![CDATA[Nov., 2024. Paper Retrospecting Available CPU Resources: SMT-Aware Scheduling to Prevent SLA Violations in Data Centers was accepted by IEEE TPDS. Congratulations to Haoyu and Tong-yu.]]></summary></entry><entry><title type="html">SOLERs Received Scholarships!</title><link href="/preview/pr-164/2024/11/05/NationalScholarship.html" rel="alternate" type="text/html" title="SOLERs Received Scholarships!" /><published>2024-11-05T00:00:00+00:00</published><updated>2026-12-03T05:02:34+00:00</updated><id>/preview/pr-164/2024/11/05/NationalScholarship</id><content type="html" xml:base="/preview/pr-164/2024/11/05/NationalScholarship.html"><![CDATA[<p>Congratulations to Haoyu Liao for being awarded the National Scholarship (Master Student) for the 2023-2024 academic year!</p>
+
+<p>Also, congratulations to Wenlong Mu and Yilei Zhang for being awarded the Third Class Company-sponsored Scholarship of DaSE, ECNU.</p>
+
+<p>祝贺廖浩宇获得2023-2024学年国家奖学金（硕士）！</p>
+
+<p>也祝贺牟文龙与张义磊获得数据科学与工程学院企业奖学金三等奖！</p>]]></content><author><name></name></author><category term="award" /><summary type="html"><![CDATA[Congratulations to Haoyu Liao for being awarded the National Scholarship (Master Student) for the 2023-2024 academic year!]]></summary></entry><entry><title type="html">Paper Accepted by IEEE/ACM ASE’24</title><link href="/preview/pr-164/2024/10/27/DeployFix-accepted.html" rel="alternate" type="text/html" title="Paper Accepted by IEEE/ACM ASE’24" /><published>2024-10-27T00:00:00+00:00</published><updated>2026-12-03T05:02:34+00:00</updated><id>/preview/pr-164/2024/10/27/DeployFix-accepted</id><content type="html" xml:base="/preview/pr-164/2024/10/27/DeployFix-accepted.html"><![CDATA[<p>Oct., 2024. Paper <em>DeployFix: Dynamic Repair of Software Deployment Failures via Constraint Solving</em> was accepted by IEEE/ACM ASE’24.
+Congratulations to Haoyu.</p>
+
+<blockquote>
+  <p><a href="https://ieeexplore.ieee.org/document/10748366">PDF</a></p>
+
+  <p><a href="https://github.com/solecnugit/rcpu">Source Code</a></p>
+</blockquote>]]></content><author><name></name></author><category term="paper" /><summary type="html"><![CDATA[Oct., 2024. Paper DeployFix: Dynamic Repair of Software Deployment Failures via Constraint Solving was accepted by IEEE/ACM ASE’24. Congratulations to Haoyu.]]></summary></entry></feed>
