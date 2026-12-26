@@ -1,9 +1,10 @@
 ---
 name: Yundai Wang
 image: images/members/Yundai-Wang.jpg
-role: undergraduatestu
+role: alumni
 grade: 2023
-description:
+student_type: undergraduatestu
+description: Fudan University
 links:
   email: 2505551883@qq.com
   home-page: https://wydhhh.github.io/
