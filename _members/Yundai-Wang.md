@@ -1,12 +1,13 @@
 ---
 name: Yundai Wang
 image: images/members/Yundai-Wang.jpg
-role: undergraduatestu
+role: alumni
 grade: 2023
-description:
+student_type: undergraduatestu
+description: Fudan University
 links:
-  email: 10235501447@stu.ecnu.edu.cn
-  github: wydhhh
+  email: 2505551883@qq.com
+  home-page: https://wydhhh.github.io/
 ---
 
-Wang Yundai, from Yantai, Shandong. I'm a member of the Computer Talent Base of East China Normal University in the class of 2023. Currently, I'm participating in scientific research under the guidance of Dr. Li Ning, and my research direction mainly focuses on memory leak detection and memory management optimization.
+Wang Yundai, from Yantai (Zhaoyuan), Shandong. He is a student of the Class of 2023 at the Computer Science Top-Notch Talent Base, School of Data Science and Engineering (DaSE), East China Normal University. During his undergraduate studies, he mainly researched memory-related systems topics, such as memory leaks, memory reclamation, hot/cold memory, and memory management optimization. During his graduate studies at the Fudan Institute of Systems for Advanced Computing (FiSAC), his research has mainly focused on RISC-V, AI compilers, and related infrastructure.
